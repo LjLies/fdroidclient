@@ -222,7 +222,7 @@ function hasPane(a) {
 }
 function paneBody(a) {
   if (a.whatsNew) return `<div class="wn">${a.whatsNew}</div>`;
-  if (variant === '2' && a.changelog) return `<div class="wn"><a href="${a.changelog}" target="_blank" rel="noopener">${a.changelog}</a></div>`;
+  if (variant === '2' && a.changelog) return `<div class="wn">Changes are listed at:<br><a href="${a.changelog}" target="_blank" rel="noopener">${a.changelog}</a></div>`;
   return `<div class="wn none">No changelog provided for this version.</div>`;
 }
 function actionButton(a) {
